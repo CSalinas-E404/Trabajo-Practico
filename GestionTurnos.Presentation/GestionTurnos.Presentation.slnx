@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../GestionTurnos.Aplication/GestionTurnos.Aplication.csproj" Id="39132d47-2650-43de-8be3-1248b293bc04" />
+  <Project Path="../GestionTurnos.Domain/GestionTurnos.Domain.csproj" Id="2dda65f4-f096-4c96-95cb-7d7439b6a9c0" />
+  <Project Path="GestionTurnos.Presentation.csproj" />
+</Solution>
